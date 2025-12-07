@@ -1,0 +1,26 @@
+* {
+    margin: 0px;
+}
+
+header {
+    background-color: chocolate;
+}
+
+.ol {
+    display: flex;
+    justify-content: space-around;
+    list-style-type: none;
+    padding: 10px;
+}
+
+.li {
+    text-decoration: none;
+    color: #ffffff;
+    padding: 2px;
+}
+
+.li:hover {
+    background-color: aliceblue;
+    color: black;
+    border-radius: 5px;
+}

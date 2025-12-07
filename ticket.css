@@ -1,0 +1,47 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(to right, #ff9966, #ff5e62);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ticket-container {
+    background-color: white;
+    padding: 25px 35px;
+    border-radius: 15px;
+    width: 350px;
+    text-align: center;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+}
+
+.ticket-container h1 {
+    color: chocolate;
+    margin-bottom: 15px;
+}
+
+.ticket-container p {
+    font-size: 18px;
+    margin: 8px 0;
+}
+
+.back-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 8px 16px;
+    background-color: chocolate;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.back-btn:hover {
+    background-color: black;
+}
